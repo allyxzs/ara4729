@@ -1,0 +1,33 @@
+{
+ "n": 4729,
+ "name": "Theatre Costume Curator",
+ "function": "theatre costume curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ef476f",
+ "layout": "balcony",
+ "port": 47290,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (costumes)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 22 l16 12 16 -12 16 20 -14 8 v46 H42 V50 L28 42 Z\" fill=\"none\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 72 h36\" stroke=\"#ef476f\" stroke-width=\"5\"/></svg>"
+}
