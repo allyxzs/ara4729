@@ -1,0 +1,10 @@
+name: ara4729
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Costume Curator — theatre costume curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4729, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4729:
+    main: src/main.cr
